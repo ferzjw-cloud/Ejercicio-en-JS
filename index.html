@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de contactos</title>
+    <link rel="stylesheet" href="./src/styles/main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Agenda de contactos</h1>
+        <form>
+            <input type="text" id="name" placeholder="Nombre" autocomplete="off" required>
+            <input type="email" id="email" placeholder="Email" autocomplete="off" required>
+            <button id="btn-cancel">Cancelar</button>
+            <button type="submit">Guardar</button>
+        </form>
+        
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Email</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+       <tbody>
+        <tr>
+            <td>Gabi</td>
+            <td>gabi@gifmd.com</td>
+            <td>
+                <button>Actualizar</button>
+                <button>Borrar</button>
+            </td>
+        </tr>
+       </tbody>
+    </table>
+        
+
+    </div>
+
+    <script src="./src/app/main.js"></script>
+</body>
+</html>
